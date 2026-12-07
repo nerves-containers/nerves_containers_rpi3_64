@@ -44,7 +44,6 @@ defmodule NervesSystemRpi3_64.MixProject do
         # {:github_releases, "#{@github_organization}/#{@app}"}
         {:prefix, "https://nerves-containers.steffend.me/artifacts/"}
       ],
-      artifact_checksum: true,
       build_runner_opts: build_runner_opts(),
       platform: Nerves.System.BR,
       platform_config: [
@@ -127,7 +126,6 @@ defmodule NervesSystemRpi3_64.MixProject do
   defp package_files do
     [
       "CHANGELOG.md",
-      "checksum.exs",
       "LICENSES/*",
       "README.md",
       "REUSE.toml",
